@@ -89,7 +89,7 @@ const Main = () => {
         <div className=" mb-[10px] h-[70px] md:h-auto  md:mb-0  md:pl-[90px] md:pr-[90px] md:w-[80%]       ">
           <Image
             src="/images/mason.svg"
-            alt="mason logo"
+            alt="masonlogo"
             height="100"
             width="100"
             className="cursor-pointer  w-[50%] md:w-[65%] lg:w-[50%] hidden md:block md:mt-[70px] lg:mt-[70px] "

@@ -13,7 +13,7 @@ const page = () => {
         <div className="md:px-[15px]  md:mb-5 md:border-b md:border-gray-300">
           <p className=" text-[22.6px] md:text-[26px] ">Optimism in Action</p>
           <p className=" leading-[22px] my-[18.28px] md:my-[21px] text-[12.8px] md:text-[15px] text-[#6E6E6E] ">
-            Being part of a community is an essential human need. Mason Studios
+            Being part of a community is an essential human need. manson Studios
             Cultural Hub is a physical and conceptual space born from an
             intuitive need to experiment, push the boundaries of our ideas, and
             provide anyone with a place of belonging.
@@ -72,7 +72,7 @@ const page = () => {
 
         <div className="md:px-[15px]  md:mb-5 md:border-b md:border-gray-300">
           <p className="text-[22.8px] md:text-[26px]">
-            The Gallery at Mason Studio{" "}
+            The Gallery at manson Studio{" "}
           </p>{" "}
           <p className="leading-[22px]  text-[12.8px] md:text-[15px] my-[18px] md:my-[21px] text-[#6E6E6E]   ">
             Housed within the Cultural Hub, The Gallery is a platform for

@@ -1,5 +1,5 @@
 {
-  "name": "mason-next-web",
+  "name": "manson-next-web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -12,9 +12,9 @@
     "contentful": "^10.5.1",
     "eslint": "8.48.0",
     "eslint-config-next": "13.4.19",
-    "next": "13.4.19",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "next": "^13.4.19",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-read-more-read-less": "^1.0.7"
   },
   "devDependencies": {

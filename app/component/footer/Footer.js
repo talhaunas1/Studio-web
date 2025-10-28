@@ -6,15 +6,15 @@ const Footer = () => {
       <div className=" text-[12.8px] md:text-[15px] text-[#000000]  pt-[10px]    ">
         <div className="flex justify-start md:justify-between  mt-[20px] leading-[22px]">
           <div className=" w-[60%]   md:w-auto ">
-            <p className="">+1 (416) 761-9736 </p>
+            <p className="">+1 (411) 711-0000 </p>
             <p>Follow Us </p>
             <p>Send us an Email </p>
           </div>
 
           <div className=" md:ml-[-35%] text-[#000000] ">
-            <p>91 Pelham Avenue</p>
+            <p>91 bellview Avenue</p>
             <p>Toronto, Canada</p>
-            <p>M6N 1A5</p>
+            <p>Q6N 2A0</p>
           </div>
 
           <div className="hidden md:block ">

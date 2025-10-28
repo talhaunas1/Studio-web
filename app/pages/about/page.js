@@ -16,7 +16,7 @@ const page = () => {
             potency of using design as a tool for actionable change.
           </p>
           <p className="text-[12.8px] md:text-[15px] text-[#6E6E6E] my-[18px] md:my-[21px]">
-            At Mason Studio, we design thoughtfully and care deeply, guided by
+            At Manson Studio, we design thoughtfully and care deeply, guided by
             our innate need to make better. This is not just to affect the world
             but to understand both the opportunities we have and the
             possibilities we can create to bring real value to society, an
@@ -134,9 +134,9 @@ const page = () => {
           </p>
           <p className=" text-[12px] mt-[12.8px] mb-[18.8px] md:text-[15px]  text-[#6E6E6E] ">
             Ashley Rumsey brings the highest standards to both the design vision
-            of projects and the management of the Mason Studio team. An advocate
+            of projects and the management of the manson Studio team. An advocate
             of purposeful design, Ashley has been a key part of the development
-            of Mason Studio s innovative research-based process. She ensures
+            of manson Studio s innovative research-based process. She ensures
             design decisions are thoughtfully evaluated based on their potential
             contribution to the end user, design process, and clients goals. Her
             collaborative approach ensures a broad-based perspective, leveraging
@@ -246,15 +246,15 @@ const page = () => {
           <ul>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2023 - Office Snapshots /</span>{" "}
-              Mason Studio Integrated Workspace
+              manson Studio Integrated Workspace
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2023 - Trend Hunter /</span>{" "}
-              Mason Studio Redesigned Its Toronto Office For The Greater Good{" "}
+              manson Studio Redesigned Its Toronto Office For The Greater Good{" "}
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2023 - BluPrint Magazine /</span>{" "}
-              Work and Inspiration Mason Studio s Office as an ideal Workspace
+              Work and Inspiration manson Studio s Office as an ideal Workspace
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2023 - FRAME Magazine /</span>{" "}
@@ -275,12 +275,12 @@ const page = () => {
               Hotel bathrooms become a focal point for designers
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
-              <span className="text-[#000000]">2023 - Dezeen /</span> Mason
+              <span className="text-[#000000]">2023 - Dezeen /</span> manson
               Studio reimagines its Toronto workspace for the greater good
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2023 - NUVO Magazine /</span>{" "}
-              Design Space: Lady Bird Bar by Mason Studio
+              Design Space: Lady Bird Bar by manson Studio
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2022 - Interior Design /</span>{" "}
@@ -291,7 +291,7 @@ const page = () => {
               Condo Kitchen
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
-              <span className="text-[#000000]">2022 - Designlines /</span> Mason
+              <span className="text-[#000000]">2022 - Designlines /</span> manson
               Studio thoughtfully designs Regent Park Condominium
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
@@ -299,7 +299,7 @@ const page = () => {
               Kimpton Banneker Hotel in Washington, D.C.
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
-              <span className="text-[#000000]">2022 - Wallpaper /</span> Mason
+              <span className="text-[#000000]">2022 - Wallpaper /</span> manson
               Studio put the focus on local artists in the new Kimpton Banneker
               hotel in Washington, DC
             </li>
@@ -315,7 +315,7 @@ const page = () => {
               <span className="text-[#000000]">
                 2021 - Interior Design China /
               </span>{" "}
-              Mason Studios New Work - Runxi Residences
+              manson Studios New Work - Runxi Residences
             </li>
             <li className="text-[12px] text-[#6E6E6E]">
               <span className="text-[#000000]">2021 - Interior Design /</span>{" "}
@@ -339,7 +339,7 @@ const page = () => {
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2020 - Interior Design /</span>{" "}
-              Mason Studio Designs Minimalist Shanghai Interior
+              manson Studio Designs Minimalist Shanghai Interior
             </li>
             <li className="text-[12px] md:text-[15px] text-[#6E6E6E]">
               <span className="text-[#000000]">2020 - Pure Luxury /</span> The
